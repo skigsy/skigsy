@@ -18,7 +18,7 @@ My current work explores practical AI: how to evaluate it, how to work with it, 
 | :--- | :--- |
 | **[Veebzy](https://github.com/skigsy/veebzy)** | Switch AI apps or providers without starting over. Your agents share project files, decisions and handoffs in a workspace you control. |
 | **[AnyRAG](https://github.com/skigsy/AnyRAG)** | Rust-native document search and Graph RAG, from an Obsidian vault to private team search with source citations. [Get AnyRAG 1.0](https://github.com/skigsy/AnyRAG/releases/tag/v1.0.0) |
-| **[BFB Index](https://micahrobertson.com/#bfb)** | Finding the balance between AI performance and affordability. A practical way to compare what you get for what you spend. |
+| **[BFB Index](https://micahrobertson.com/bfb)** | Finding the balance between AI performance and affordability. A practical way to compare what you get for what you spend. |
 | **[Mainframe](https://micahrobertson.com/mainframe/)** | Explore the 3D map of how my agents, machines and services work together. |
 
 ### How I work
