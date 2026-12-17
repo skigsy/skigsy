@@ -1,38 +1,46 @@
-<a href="https://micahrobertson.com"><img src="./profile-banner.svg" alt="Micah Robertson — Strategy · Systems · People. Enterprise delivery, applied AI, and systems design." width="100%" /></a>
+<a href="https://micahrobertson.com/mainframe/"><img src="./profile/masthead.webp" width="100%" alt="Micah Robertson — explore my interactive 3D Mainframe" /></a>
 
 <p align="center">
-  <a href="https://micahrobertson.com"><b>WEBSITE</b></a> &nbsp; / &nbsp;
-  <a href="https://micahrobertson.com/#explore"><b>SELECTED WORK</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/micahrobertson"><b>LINKEDIN</b></a>
+  <a href="https://micahrobertson.com/mainframe/"><strong>Mainframe 3D</strong></a> ·
+  <a href="https://micahrobertson.com/">Website</a> ·
+  <a href="https://www.linkedin.com/in/micahrobertson">LinkedIn</a>
 </p>
 
-### Make the idea useful.
+I’m Micah. I lead enterprise projects and build software in Houston.
 
-I work where business strategy, people, and technology meet. I lead complex initiatives from the first conversation through delivery, and build tools that help people make better decisions and get work done.
-
-My current work explores practical AI: how to evaluate it, how to work with it, and how to build systems that stay useful once the demo is over.
-
-### Selected work
-
-| Project | What it's for |
-| :--- | :--- |
-| **[Veebzy](https://github.com/skigsy/veebzy)** | Switch AI apps or providers without starting over. Your agents share project files, decisions and handoffs in a workspace you control. |
-| **[AnyRAG](https://github.com/skigsy/AnyRAG)** | Rust-native document search and Graph RAG, from an Obsidian vault to private team search with source citations. [Get AnyRAG 1.0](https://github.com/skigsy/AnyRAG/releases/tag/v1.0.0) |
-| **[BFB Index](https://micahrobertson.com/bfb)** | Finding the balance between AI performance and affordability. A practical way to compare what you get for what you spend. |
-| **[Mainframe](https://micahrobertson.com/mainframe/)** | Explore the 3D map of how my agents, machines and services work together. |
-
-### How I work
-
-**Start with a shared goal.** Make the constraints and tradeoffs clear enough for a team to act.
-
-**Design for how people work.** Account for trust, incentives, and the decisions people make every day.
-
-**Stay through delivery.** A framework earns its place by improving a decision, a plan, or the product itself.
+I got tired of explaining the same project to every AI app I opened, so I gave my machines and agents a shared memory. Pull [Mainframe](https://micahrobertson.com/mainframe/) apart in 3D to see how it works.
 
 ---
 
-<sub>12+ years delivering · 20+ enterprise engagements · 10+ industries<br />MBA, Rice University · BBA, Management Information Systems · PMP · PMI-ACP · PSM II · PSPO II · Lean Six Sigma Black Belt</sub>
+<p>
+  <a href="https://github.com/skigsy/Veebzy"><img align="left" width="42" src="./profile/veebzy.svg" alt="Veebzy repository" /></a>
+  <strong><a href="https://github.com/skigsy/Veebzy">Veebzy</a></strong><br />
+  Switch AI apps mid-project. Keep your files, decisions, and handoffs in one workspace you control.
+</p>
 
-<br />
+<p>
+  <a href="https://github.com/skigsy/AnyRAG"><img align="left" width="42" src="./profile/anyrag.svg" alt="AnyRAG repository" /></a>
+  <strong><a href="https://github.com/skigsy/AnyRAG">AnyRAG</a></strong> · <a href="https://github.com/skigsy/AnyRAG/releases/latest">Download</a><br />
+  Search your documents and see the passages behind each answer. Built in Rust.
+</p>
 
-**Have a difficult project or a system that needs untangling? [Let's talk.](https://micahrobertson.com/#connect)**
+<p>
+  <a href="https://micahrobertson.com/bfb"><img align="left" width="42" src="./profile/bfb.svg" alt="Compare AI models" /></a>
+  <strong><a href="https://micahrobertson.com/bfb">BFB Index</a></strong><br />
+  Compare AI models on price and performance. See when a cheaper model holds its own.
+</p>
+
+---
+
+**[Let’s talk](https://micahrobertson.com/#connect)** if you’ve got a project that’s stuck or a system that needs untangling.
+
+<details>
+<summary>Background and credentials</summary>
+
+12+ years in delivery · 20+ enterprise engagements · 10+ industries
+
+MBA, Rice University · BBA, Management Information Systems
+
+PMP · PMI-ACP · PSM II · PSPO II · Lean Six Sigma Black Belt
+
+</details>
