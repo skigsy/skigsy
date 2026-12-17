@@ -31,8 +31,8 @@ That’s how I got interested in AI. I want to know how much of that work a mach
 
 <p>
   <a href="https://github.com/skigsy/AnyRAG"><img align="left" width="42" src="./profile/anyrag.svg" alt="AnyRAG repository" /></a>
-  <strong><a href="https://github.com/skigsy/AnyRAG">AnyRAG</a></strong> · <a href="https://github.com/skigsy/AnyRAG/releases/latest">Download</a><br />
-  “Where did you get that?” is a perfectly reasonable follow-up. I built AnyRAG in Rust so you can go straight from a search result to the exact passage in your notes. Search an Obsidian vault or trace a dependency through team documents with Graph RAG.
+  <strong><a href="https://github.com/skigsy/AnyRAG">AnyRAG</a></strong><br />
+  “Where did you get that?” is a perfectly reasonable follow-up. I built AnyRAG in Rust so you can go straight from a search result to the exact passage in your notes. Search a folder on your laptop, let your AI quote the source, or give a team access to the files they need.
 </p>
 
 <p>
