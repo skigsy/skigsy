@@ -17,7 +17,7 @@ I’m Micah, a strategy and technology consultant in Houston. As a teenager, I b
 
 I’ve spent **12+ years** working on enterprise software and business transformation across **20+ engagements in 10+ industries**. I still like a good stress test. **What breaks three steps downstream if we change this today?**
 
-On one project, that meant sitting down with people in drilling, land, finance, regulatory, and production to figure out how a change in one part of the business would affect the others. Everybody knew their piece. Getting the whole picture was the part that ate up the hours.
+On a big project, everybody knows their piece. Figuring out where a change in one system will cause trouble in another can eat up a lot of hours.
 
 That’s how I got interested in AI. I want to know how much of that work a machine can take on, where it gets things wrong, and how quickly I can check its work.
 
@@ -49,6 +49,6 @@ That’s how I got interested in AI. I want to know how much of that work a mach
 
 ---
 
-**Have a project that’s stuck or a system that needs untangling? [Let’s talk.](https://micahrobertson.com/#connect)**
+**Working on complex systems, enterprise delivery, or AI reliability? [Let’s trade notes.](https://micahrobertson.com/#connect)**
 
 <sub>MBA, Rice University · BBA, Management Information Systems, University of Houston<br />PMP · PMI-ACP · PSM II · PSPO II · Lean Six Sigma Black Belt</sub>
