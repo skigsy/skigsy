@@ -24,9 +24,9 @@ That’s how I got interested in AI. I want to know how much of that work a mach
 ## What I’m building
 
 <p>
-  <a href="https://github.com/skigsy/Veebzy"><img align="left" width="42" src="./profile/veebzy.svg" alt="Veebzy repository" /></a>
-  <strong><a href="https://github.com/skigsy/Veebzy">Veebzy</a></strong><br />
-  I got tired of explaining the same project to every AI app I opened. Veebzy keeps the files, decisions, and handoffs in a workspace you control. Switch apps or providers and the next agent can pick up where the last one stopped.
+  <a href="https://github.com/skigsy/Mineframe"><img align="left" width="42" src="./profile/mineframe.svg" alt="Mineframe repository" /></a>
+  <strong><a href="https://github.com/skigsy/Mineframe">Mineframe</a></strong><br />
+  I got tired of explaining the same project to every AI app I opened. Mineframe keeps the files, decisions, and handoffs in a workspace you control. Switch apps or providers and the next agent can pick up where the last one stopped.
 </p>
 
 <p>

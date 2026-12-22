@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name" width="64" height="64" viewBox="0 0 64 64"><title id="name">mineframe</title><rect width="64" height="64" rx="13" fill="#052729"/><defs><linearGradient id="gilt" gradientUnits="userSpaceOnUse" x1="32" y1="68" x2="1165" y2="306">
+      <stop stop-color="#faeacc"/>
+      <stop offset=".37" stop-color="#e2ba78"/>
+      <stop offset=".56" stop-color="#ffe7b6"/>
+      <stop offset=".98" stop-color="#c99852"/>
+    </linearGradient></defs><g transform="translate(14 -8) scale(.21) skewX(-11)" fill="#f8cf8f"><path transform="translate(0 0)" fill-rule="evenodd"  d="M0 180C15 151 31 134 49 134C68 134 72 147 68 166L66 177C82 150 99 134 118 134C137 134 141 148 136 168L134 177C150 150 167 134 186 134C205 134 209 148 204 168L193 219C187 247 201 254 237 201L242 205C220 241 202 253 185 253C167 253 160 241 165 220L177 165C183 133 149 154 129 204L119 249L90 253L109 165C115 133 81 154 61 204L51 249L22 253L40 166C46 138 30 146 6 183Z"/></g><path d="M13 54h26l5-5h6" stroke="#74bda9" stroke-width="2" fill="none"/><circle cx="51" cy="49" r="2.6" fill="#74bda9"/></svg>
