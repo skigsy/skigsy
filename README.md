@@ -1,10 +1,12 @@
 # Micah Robertson
 
+I lead enterprise software projects. I also build open-source tools to coordinate AI agents and check their work on my own projects.
+
 ## What I’m building
 
 ### [Mineframe](https://github.com/skigsy/Mineframe)
 
-A Git diff won’t tell you which fix the last agent tried and backed out. Mineframe gives my agents a place to record that decision, the checks they ran and what’s still open. I can pick up the work in another app without pasting a transcript into it.
+A Git diff won’t tell you which fix the last agent tried and backed out. Mineframe keeps those decisions, project rules and test results in a local workspace I control. I can switch apps or AI providers and pick up the work without pasting a transcript into a new chat.
 
 ### [AnyRAG](https://github.com/skigsy/AnyRAG)
 
